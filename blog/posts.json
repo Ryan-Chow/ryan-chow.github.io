@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "4-week-sat-study-plan",
+    "title": "How to Study for the SAT in 4 Weeks: A Week-by-Week Plan",
+    "desc": "A 4-week SAT study plan from a 1560 scorer: diagnostic test, error log, targeted drills and a taper week. Built for the digital SAT, free tools only.",
+    "kicker": "SAT prep",
+    "date": "2026-12-12",
+    "date_human": "December 12, 2026",
+    "read": 9,
+    "faq": [
+      ["Is 4 weeks enough time to study for the SAT?", "Yes, for most students. Four weeks covers two full practice tests, two weeks of targeted drilling and a rest week. Students who need to learn math content from scratch, such as all of Algebra 2, do better with two to three months."],
+      ["How much can you raise your SAT score in a month?", "It depends on where you start and why you're missing questions. Students who have never seen the digital format, or who lose points on a few repeatable skills, improve the most. The closer you already are to 1500, the smaller and harder each gain gets."],
+      ["How many practice tests should you take in a month?", "Two, or three at most. One at the start as a diagnostic and one in week 3. A test you don't review carefully is three hours you could have spent on your weak skills."],
+      ["What is the best free way to study for the SAT?", "Bluebook practice tests for full-length practice, Khan Academy and the College Board question bank for skill drills, and an error log to connect them. All three come from College Board or are built with it."],
+      ["Should you use Desmos on every math question?", "No. Desmos is fastest for systems of equations, anything with a graph and equations that are hard to solve by hand. Simple arithmetic and one-step algebra are quicker on paper."]
+    ]
+  }
+]
