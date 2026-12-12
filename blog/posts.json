@@ -1,5 +1,38 @@
 [
   {
+    "slug": "sat-error-log-template",
+    "title": "SAT Error Log: Free Template and How to Use It",
+    "desc": "A free SAT error log template (Excel and Google Sheets) plus a step-by-step guide to reviewing missed questions, from a 1560 scorer.",
+    "kicker": "SAT prep",
+    "date": "2026-12-12",
+    "date_human": "December 12, 2026",
+    "read": 7,
+    "faq": [
+      [
+        "What is an SAT error log?",
+        "A list of every practice question you missed or guessed on, with the skill tested, the reason you missed it and what you'll do next time. Students use it to find the few skills that cost them the most points."
+      ],
+      [
+        "Should an error log be on paper or in a spreadsheet?",
+        "A spreadsheet, if you can. It sorts and counts for you, so you can see your weakest skills without tallying by hand. Paper works if writing by hand helps you remember."
+      ],
+      [
+        "How long does an error log take?",
+        "About two to three minutes per question. Reviewing a full practice test with 25 misses takes around an hour, which is a better use of that hour than starting another test."
+      ],
+      [
+        "Does Bluebook keep an error log for you?",
+        "Bluebook's score report shows which questions you missed and the correct answers. It doesn't record why you missed them, and that reason is what tells you how to study."
+      ],
+      [
+        "How many questions should be in my error log?",
+        "As many as you miss or guess on. The log gets shorter by itself as your weak skills improve."
+      ]
+    ],
+    "hero": "hero.jpg",
+    "hero_alt": "SAT error log template with columns for skill, miss type, what happened and the fix for next time"
+  },
+  {
     "slug": "4-week-sat-study-plan",
     "title": "How to Study for the SAT in 4 Weeks: A Week-by-Week Plan",
     "desc": "A 4-week SAT study plan from a 1560 scorer: diagnostic test, error log, targeted drills and a taper week. Built for the digital SAT, free tools only.",
