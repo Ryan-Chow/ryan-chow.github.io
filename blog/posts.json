@@ -1,5 +1,42 @@
 [
   {
+    "slug": "online-college-essay-review",
+    "title": "Online College Essay Review: Get Feedback Today",
+    "desc": "Get your college essay reviewed online today: 30-minute drop-in sessions with students admitted last year, $29.99, no account needed.",
+    "kicker": "College essays",
+    "date": "2026-12-12",
+    "date_human": "December 12, 2026",
+    "read": 6,
+    "faq": [
+      [
+        "Can I get my college essay reviewed today?",
+        "Usually, yes. Drop-in slots can be booked as soon as two hours ahead. Whether a slot is open today depends on the calendar, so check it first."
+      ],
+      [
+        "How much does a college essay review cost?",
+        "A 30-minute drop-in session is $29.99. There is no package or subscription, and you pay only after a tutor is matched to your request."
+      ],
+      [
+        "Will you write or rewrite my essay?",
+        "No. We give feedback and you make the changes. The essay has to be your own work, and it reads better that way."
+      ],
+      [
+        "Is one session enough?",
+        "For one personal statement, usually. You can book a second session after revising to check that the changes worked."
+      ],
+      [
+        "Do I need an account?",
+        "No. You book with an email address and join from the link we send."
+      ],
+      [
+        "Can parents book for their student?",
+        "Yes. Book with your own email and forward the link. The session works best when the student is the one talking through the draft."
+      ]
+    ],
+    "hero": "hero.jpg",
+    "hero_alt": "A college essay draft with review comments in the margin"
+  },
+  {
     "slug": "sat-error-log-template",
     "title": "SAT Error Log: Free Template and How to Use It",
     "desc": "A free SAT error log template (Excel and Google Sheets) plus a step-by-step guide to reviewing missed questions, from a 1560 scorer.",
