@@ -63,7 +63,7 @@ img { display: block; max-width: 100%; }
 .article .toc ol { margin: 0; padding-left: 18px; line-height: 24px; }
 .article .callout { background: var(--color-accent-100); border-left: 3px solid var(--color-accent); padding: 16px 20px; margin: 0 0 20px; }
 .article .callout p:last-child { margin-bottom: 0; }
-.article .cta { margin: 48px 0 0; padding: 28px; background: #c7d9ea; }
+.article .cta { margin: 48px 0 0; padding: 28px; background: #b3c7da; }
 .article .cta h2 { margin: 0 0 8px; font-size: 28px; }
 .article .cta p { margin: 0 0 18px; }
 .article .cta .row { display: flex; gap: 12px; flex-wrap: wrap; }
