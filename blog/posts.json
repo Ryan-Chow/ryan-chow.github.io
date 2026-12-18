@@ -1,5 +1,38 @@
 [
   {
+    "slug": "smart-kid-bad-grades",
+    "title": "Smart Kid, Bad Grades: What Helps a Teen Who Won't Study",
+    "desc": "Five reasons a capable teenager gets bad grades, how to tell which one you're dealing with, what to say, and when a tutor helps.",
+    "kicker": "For parents",
+    "date": "2026-12-17",
+    "date_human": "December 17, 2026",
+    "read": 7,
+    "faq": [
+      [
+        "Is my teenager just lazy?",
+        "Rarely. A teen who puts hours into a sport, a game or a job has the ability to work. With school, they usually don't know how to study, are buried in missing work, or would rather not try than try and fail."
+      ],
+      [
+        "Should I take away the phone until grades improve?",
+        "Consequences without a plan tend to produce resentment and the same grades. If you set limits, tie them to something your teen controls, such as the daily 30-minute block, and not to the grade itself."
+      ],
+      [
+        "How long until grades improve?",
+        "Turning in missing work can raise a grade within a week or two. Higher test scores usually take one or two units, because the study method needs a test to prove itself on."
+      ],
+      [
+        "Will a tutor help a teen who isn't motivated?",
+        "It can, when the tutor is someone they'll listen to and the first goal is small. It won't help if the student refuses to take part, so have them join the first call."
+      ],
+      [
+        "What if my teen refuses tutoring?",
+        "Ask them to try one session and decide afterward. Let them choose the subject and the time. Most objections are to being told they need help, and they fade once the session is about a specific test or assignment."
+      ]
+    ],
+    "hero": "hero.jpg",
+    "hero_alt": "A gradebook showing high test scores and missing homework adding up to a low grade"
+  },
+  {
     "slug": "online-college-essay-review",
     "title": "Online College Essay Review: Get Feedback Today",
     "desc": "Get your college essay reviewed online today: 30-minute drop-in sessions with students admitted last year, $29.99, no account needed.",
